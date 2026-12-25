@@ -1,0 +1,16 @@
+# dsh-session-delete — bundle patch
+#
+# 插件的「挂载声明」。DSH 启动时按 bundle 层栈叠加各插件的 patch，
+# 本文件把会话删除插件插入当前 profile 的配置树。
+#
+# 安装：
+#   dsh plugin --profile desktop add dsh-session-delete
+#
+# 本插件目前没有可调配置项。若将来需要，就在这里加 config 行：
+#   - insert:
+#       - id: dsh-session-delete
+#         name: dsh-session-delete
+
+- insert:
+    - id: dsh-session-delete
+      name: dsh-session-delete

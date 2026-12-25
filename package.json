@@ -1,0 +1,53 @@
+{
+  "name": "dsh-session-delete",
+  "version": "1.0.0",
+  "description": "DeepSeek Harness 会话删除插件:在侧边栏会话的「...」菜单里加一行「删除会话」,二次确认后永久删除该会话的日志、投影缓存与工作区登记 —— 像网页版 DeepSeek 那样真正删掉,而不只是归档隐藏。Delete a session for real from the DSH sidebar: a row in each session's \"...\" menu that, after confirmation, removes the session log, its projection cache and its workspace accounting.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "session",
+    "delete",
+    "remove",
+    "sidebar",
+    "workspace",
+    "web-ui"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chiyuhan59-debug/dsh-session-delete.git"
+  },
+  "homepage": "https://github.com/chiyuhan59-debug/dsh-session-delete#readme",
+  "bugs": "https://github.com/chiyuhan59-debug/dsh-session-delete/issues"
+}
