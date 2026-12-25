@@ -30,7 +30,7 @@ $dsh = "E:\deepseek\resources\runtime\cli\bin\dsh.cmd"
 & $dsh plugin --profile desktop add "E:\path\to\dsh-session-delete-1.0.0.tgz"
 
 # 从 GitHub（需要先把包推上去，<owner> 换成你的用户名）
-& $dsh plugin --profile desktop add github:chiyuhan59-debug/dsh-session-delete
+& $dsh plugin --profile desktop add github:Babel-Astral/dsh-session-delete
 ```
 
 第 3 条如果是带 `prepare` 脚本的 git 包，pnpm 会拦下构建脚本并要求把 pnpm 打印的那个 key 加进 profile 的 `pnpm-workspace.yaml` 的 `allowBuilds`。本插件是纯手写 JavaScript、没有构建步骤，所以不涉及。

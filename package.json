@@ -46,8 +46,8 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/chiyuhan59-debug/dsh-session-delete.git"
+    "url": "git+https://github.com/Babel-Astral/dsh-session-delete.git"
   },
-  "homepage": "https://github.com/chiyuhan59-debug/dsh-session-delete#readme",
-  "bugs": "https://github.com/chiyuhan59-debug/dsh-session-delete/issues"
+  "homepage": "https://github.com/Babel-Astral/dsh-session-delete#readme",
+  "bugs": "https://github.com/Babel-Astral/dsh-session-delete/issues"
 }

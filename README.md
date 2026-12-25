@@ -41,7 +41,7 @@ $dsh = "E:\deepseek\resources\runtime\cli\bin\dsh.cmd"
 & $dsh plugin --profile desktop add "E:\path\to\dsh-session-delete-1.0.0.tgz"
 
 # from GitHub
-& $dsh plugin --profile desktop add github:chiyuhan59-debug/dsh-session-delete
+& $dsh plugin --profile desktop add github:Babel-Astral/dsh-session-delete
 ```
 
 If the git package has a `prepare` script, pnpm blocks the build and asks you to add the key it
